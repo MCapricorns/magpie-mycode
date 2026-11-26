@@ -1,8 +1,11 @@
 {
   "name": "magpie-agent-mycode",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "magpie agent plugin: MYCode reads its model and key from magpie's gateway",
   "type": "module",
+  "scripts": {
+    "test": "node --test agent.test.js"
+  },
   "files": [
     "agent.js",
     "icon.svg",
